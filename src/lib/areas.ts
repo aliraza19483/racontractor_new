@@ -15,6 +15,12 @@ export interface Area {
   nearby: string[];
   /** One locality-specific FAQ */
   faq: { q: string; a: string };
+  /** Gallery photo IDs for this area (shown as real site photos) */
+  photoIds?: number[];
+  /** Specific apartment societies / commercial hubs we have worked in */
+  landmarks?: string[];
+  /** False Ceiling Design Trends & Rates section for top-tier areas */
+  ceilingTrends?: { trends: string[]; rateNote: string };
 }
 
 type Seed = Omit<Area, "slug">;
@@ -33,6 +39,22 @@ const seeds: Seed[] = [
     faq: {
       q: "Can you renovate an older villa in Jubilee Hills without rebuilding it?",
       a: "Yes. After a site inspection we separate repair work (wiring, plaster, waterproofing checks) from new interior work in the BOQ, so you only pay for what the building actually needs.",
+    },
+    photoIds: [43, 49, 51, 54],
+    landmarks: [
+      "Road No. 36 and Road No. 45 independent villas",
+      "KBR Park-facing bungalows",
+      "Jubilee Hills Co-operative House Building Society layouts",
+      "Designer boutiques on Road No. 10",
+    ],
+    ceilingTrends: {
+      trends: [
+        "Multi-level gypsum ceilings with integrated warm-white cove lighting for villa living rooms",
+        "POP moulding patterns in traditional-style dining rooms",
+        "Coffered ceiling designs for large master bedrooms",
+        "Concealed profile lighting in villa corridors and stairwells",
+      ],
+      rateNote: "Villa ceiling projects in Jubilee Hills typically range from ₹90–200+ per sq ft depending on design complexity, number of levels and lighting points. We provide an exact BOQ after a site visit.",
     },
   },
   {
@@ -64,6 +86,23 @@ const seeds: Seed[] = [
       q: "Will you work within my gated community's contractor rules in Gachibowli?",
       a: "Yes. Share your association's rules (working hours, deposits, material entry) before we start, and we schedule civil, ceiling, electrical and carpentry work to fit them.",
     },
+    photoIds: [24, 28, 30, 35, 40],
+    landmarks: [
+      "My Home Bhooja, My Home Mangala and My Home Vihanga apartments",
+      "Aparna Sarovar and Aparna CyberZon gated communities",
+      "Rajapushpa Atria and Rajapushpa Provincia villas",
+      "DLF Cyber City and Lemon Tree commercial hub",
+      "Gachibowli IT Park and surrounding tech offices",
+    ],
+    ceilingTrends: {
+      trends: [
+        "Simple peripheral gypsum ceilings with LED cove strips for 2 BHK and 3 BHK flats",
+        "Island ceiling designs with spot lighting for open-plan living-dining areas",
+        "Grid ceilings with acoustic panels for IT offices and co-working spaces",
+        "Concealed profile lighting in corridors and bedrooms",
+      ],
+      rateNote: "Apartment ceiling projects in Gachibowli typically range from ₹55–140 per sq ft depending on design, with office grid ceilings at the lower end and multi-level living room designs higher. We provide an exact BOQ after a site visit.",
+    },
   },
   {
     name: "Kondapur",
@@ -78,6 +117,22 @@ const seeds: Seed[] = [
     faq: {
       q: "How do you manage a tight move-in date for a Kondapur apartment?",
       a: "We agree the scope and itemised BOQ up front, order long-lead items such as carpentry hardware early, and run ceiling, electrical and carpentry work in a planned sequence with a site manager tracking progress.",
+    },
+    photoIds: [8, 9, 49, 51],
+    landmarks: [
+      "Manbhum Rhapsody and Manbhum Riviera apartments",
+      "Vajra Jasmine County and Vasathi Navya gated communities",
+      "Brigade Rubix and Lanco Hills towers",
+      "Kondapur Main Road commercial strip and retail spaces",
+    ],
+    ceilingTrends: {
+      trends: [
+        "Budget-friendly flat gypsum ceilings with peripheral cove lighting for 2 BHK apartments",
+        "POP false ceiling with cove strip and recessed spots for living rooms",
+        "Compact island ceiling designs for smaller dining or bedroom areas",
+        "Moisture-resistant PVC ceilings for balcony utility zones",
+      ],
+      rateNote: "Apartment ceiling work in Kondapur typically ranges from ₹55–130 per sq ft. Budget options start with simple gypsum flats; living room designs with cove lighting sit in the mid range. We provide an exact BOQ after a site visit.",
     },
   },
   {

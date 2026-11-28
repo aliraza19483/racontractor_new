@@ -50,10 +50,39 @@ export default async function PostPage({ params }: Props) {
       </section>
       <article className="section section-light">
         <div className="container-luxury max-w-3xl">
+          {p.calloutBox && (
+            <div className="mb-10 rounded-lg border-l-4 border-[var(--color-gold-dark)] bg-[var(--color-beige)] p-5">
+              <Link href={p.calloutBox.href} className="text-lg font-semibold text-[var(--color-gold-dark)] hover:underline font-[family-name:var(--font-playfair)]">
+                → {p.calloutBox.text}
+              </Link>
+            </div>
+          )}
           {p.sections.map((s) => (
             <div key={s.h} className="mb-8">
               <h2 className="text-2xl font-[family-name:var(--font-playfair)] text-[var(--color-navy)] mb-3">{s.h}</h2>
               {s.p.map((t) => <p key={t} className="mb-3 leading-relaxed text-[var(--color-black-soft)]">{t}</p>)}
+              {s.table && (
+                <div className="overflow-x-auto mt-4 mb-2">
+                  <table className="w-full text-sm border-collapse border border-[var(--color-gray-light)]">
+                    <thead>
+                      <tr className="bg-[var(--color-navy)] text-white">
+                        {s.table.headers.map((h) => (
+                          <th key={h} className="px-4 py-3 text-left font-semibold">{h}</th>
+                        ))}
+                      </tr>
+                    </thead>
+                    <tbody>
+                      {s.table.rows.map((row, ri) => (
+                        <tr key={ri} className={ri % 2 === 0 ? "bg-white" : "bg-[var(--color-beige)]"}>
+                          {row.map((cell, ci) => (
+                            <td key={ci} className="px-4 py-3 border-t border-[var(--color-gray-light)]">{cell}</td>
+                          ))}
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
             </div>
           ))}
           <h2 className="text-xl font-[family-name:var(--font-playfair)] text-[var(--color-navy)] mb-3">Related services</h2>

@@ -5,8 +5,8 @@ import { areas } from "@/lib/areas";
 import { posts } from "@/lib/blog";
 
 const BASE = "https://racontractor.in";
-// Update this date when page content really changes (not on every build).
-const UPDATED = new Date("2026-10-14");
+
+const UPDATED = new Date("2026-11-28");
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = UPDATED;

@@ -150,6 +150,34 @@ export default async function ServicePage({ params }: Props) {
             </div>
           </section>
 
+          {s.slug === "false-ceiling-hyderabad" && (
+            <section className="section section-light">
+              <div className="container-luxury">
+                <h2 className="text-2xl md:text-3xl font-[family-name:var(--font-playfair)] text-[var(--color-navy)] mb-8">
+                  Our False Ceiling Design Services
+                </h2>
+                <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+                  <div className="rounded-lg bg-[var(--color-beige)] p-5 border border-[var(--color-gray-light)]">
+                    <h3 className="text-lg font-[family-name:var(--font-playfair)] text-[var(--color-navy)]">3D Layout Planning</h3>
+                    <p className="mt-2 text-sm text-[var(--color-gray-medium)] leading-relaxed">We create a detailed ceiling layout in 3D so you can visualise the design — levels, cove positions, light points and material zones — before any work begins on site.</p>
+                  </div>
+                  <div className="rounded-lg bg-[var(--color-beige)] p-5 border border-[var(--color-gray-light)]">
+                    <h3 className="text-lg font-[family-name:var(--font-playfair)] text-[var(--color-navy)]">Cove Lighting Design</h3>
+                    <p className="mt-2 text-sm text-[var(--color-gray-medium)] leading-relaxed">Warm-white LED strip placement, cove profile shape and colour temperature are designed as part of the ceiling — not added as an afterthought. The result is even, ambient light that complements the room.</p>
+                  </div>
+                  <div className="rounded-lg bg-[var(--color-beige)] p-5 border border-[var(--color-gray-light)]">
+                    <h3 className="text-lg font-[family-name:var(--font-playfair)] text-[var(--color-navy)]">POP &amp; Gypsum Patterns</h3>
+                    <p className="mt-2 text-sm text-[var(--color-gray-medium)] leading-relaxed">From simple peripherals to multi-level coffered and island designs — we select the right POP moulding or gypsum board pattern for each room, balancing looks, ceiling height and budget.</p>
+                  </div>
+                  <div className="rounded-lg bg-[var(--color-beige)] p-5 border border-[var(--color-gray-light)]">
+                    <h3 className="text-lg font-[family-name:var(--font-playfair)] text-[var(--color-navy)]">Wooden Slat Designs</h3>
+                    <p className="mt-2 text-sm text-[var(--color-gray-medium)] leading-relaxed">Wooden slat and batten ceilings add warmth to living rooms, lobbies and commercial spaces. We select species, spacing and finish to match your interior style and maintain a clean, modern look.</p>
+                  </div>
+                </div>
+              </div>
+            </section>
+          )}
+
           <section className="section section-light">
             <div className="container-luxury">
               <h2 className="text-2xl md:text-3xl font-[family-name:var(--font-playfair)] text-[var(--color-navy)] mb-8">

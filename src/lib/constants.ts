@@ -34,7 +34,7 @@ export const navItems: NavItem[] = [
       { label: "Turnkey Construction", href: "/services/turnkey-construction-hyderabad" },
       { label: "Home Interior Design", href: "/services/home-interior-design-hyderabad" },
       { label: "Modular Kitchens", href: "/services/modular-kitchen-hyderabad" },
-      { label: "False Ceiling & Lighting", href: "/services/false-ceiling-hyderabad" },
+      { label: "False Ceiling Design & Lighting", href: "/services/false-ceiling-hyderabad" },
       { label: "Painting & Wall Finishes", href: "/services/painting-contractors-hyderabad" },
       { label: "Electrical Work", href: "/services/electrical-contractors-hyderabad" },
       { label: "Commercial Interior Fit-outs", href: "/services/commercial-interior-contractors-hyderabad" },

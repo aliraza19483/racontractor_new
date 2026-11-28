@@ -5,8 +5,10 @@ export interface Post {
   metaTitle?: string;
   description: string;
   date: string;
-  sections: { h: string; p: string[] }[];
+  sections: { h: string; p: string[]; table?: { headers: string[]; rows: string[][] } }[];
   related: string[];
+  /** Optional callout box shown near the top of the article */
+  calloutBox?: { text: string; href: string };
 }
 
 export const posts: Post[] = [
@@ -104,12 +106,34 @@ export const posts: Post[] = [
     slug: "false-ceiling-cost-per-sq-ft-hyderabad",
     title: "False Ceiling Cost per Sq Ft in Hyderabad: What Decides the Rate",
     metaTitle: "False Ceiling Cost per Sq Ft in Hyderabad",
-    description: "What decides the per sq ft rate of a false ceiling in Hyderabad: ceiling type, design, lighting, height and how to compare quotes properly.",
-    date: "2026-10-11",
+    description: "What decides the per sq ft rate of a false ceiling in Hyderabad: ceiling type, design, lighting, height, a quick price range table and how to compare quotes properly.",
+    date: "2026-11-28",
+    /** calloutBox shown near the top of the article page */
+    calloutBox: {
+      text: "Explore our custom false ceiling design services in Hyderabad",
+      href: "/services/false-ceiling-hyderabad",
+    },
     sections: [
       {
         h: "Ceiling type changes the rate",
         p: ["Gypsum board, POP, grid ceilings with mineral-fibre or metal tiles, and wood or PVC panel ceilings are all priced differently. A plain flat gypsum ceiling costs less than a multi-level design with cove lighting, and acoustic or wood-finish panels sit higher again."],
+      },
+      {
+        h: "Indicative price ranges per sq ft (Hyderabad, 2026)",
+        p: [
+          "The table below gives rough starting ranges. Your actual rate will depend on ceiling height, design complexity, number of lighting points and site conditions. These figures include framing, boards, putty and painting but exclude lighting fixtures unless noted.",
+        ],
+        table: {
+          headers: ["Ceiling Type", "Approx. Range (₹ per sq ft)", "Best For"],
+          rows: [
+            ["Plain gypsum board (flat)", "55 – 85", "Bedrooms, corridors, budget builds"],
+            ["Gypsum with cove lighting design", "90 – 140", "Living rooms, master bedrooms"],
+            ["POP with mouldings / patterns", "75 – 130", "Decorative rooms, dining areas"],
+            ["Wooden slat / panel ceiling", "150 – 280", "Living rooms, lobbies, premium offices"],
+            ["Grid ceiling (mineral fibre)", "55 – 90", "Offices, clinics, commercial spaces"],
+            ["Multi-level designer ceiling", "120 – 200+", "Luxury villas, showrooms"],
+          ],
+        },
       },
       {
         h: "Design, height and lighting",
@@ -152,25 +176,38 @@ export const posts: Post[] = [
   },
   {
     slug: "interior-contractor-vs-interior-designer-hyderabad",
-    title: "Interior Contractor vs Interior Designer in Hyderabad: Which Do You Need?",
-    metaTitle: "Interior Contractor vs Designer in Hyderabad",
-    description: "The difference between hiring an interior contractor and an interior designer in Hyderabad, and when a contractor handling design and execution makes sense.",
-    date: "2026-10-11",
+    title: "Interior Contractor vs Interior Designer in Hyderabad: Why You May Not Need Both",
+    metaTitle: "Contractor vs Designer in Hyderabad — One Roof",
+    description: "Why hiring a contractor who also handles layout planning and design — like RA Contractor — saves coordination, cost and time compared with engaging separate firms in Hyderabad.",
+    date: "2026-11-28",
     sections: [
       {
-        h: "What each one does",
-        p: ["An interior designer focuses on concept, layout, mood boards and drawings. An interior contractor focuses on executing the work on site: civil changes, ceilings, electrical, carpentry, painting and finishing. Some firms offer both, others only one."],
+        h: "The traditional split — and why it is outdated",
+        p: [
+          "Traditionally, an interior designer creates the concept, mood boards and drawings, and then a separate contractor executes the work on site. This two-team model can work for very large or brand-sensitive projects, but for most homes and offices in Hyderabad it adds an unnecessary layer of coordination, cost and finger-pointing.",
+        ],
       },
       {
-        h: "When a contractor alone is enough",
-        p: ["If you already know the layout and finishes you want, or you have drawings from a designer or architect, a contractor can execute them directly. This can reduce coordination layers, since one team is accountable for cost, quality and timeline."],
+        h: "Design + execution under one roof at RA Contractor",
+        p: [
+          "At RA Contractor, we provide both layout and design planning and turnkey execution under one contract. Our team handles 3D ceiling layout design, space planning, material and finish selection, and then executes the civil, electrical, ceiling, carpentry and painting work on site — with a single BOQ, single point of accountability and no coordination gaps.",
+          "This means you do not need to hire a separate designer and then a separate contractor. You get one team that designs, quotes and builds — which saves time, reduces miscommunication and keeps costs transparent.",
+        ],
       },
       {
-        h: "When you may want a designer too",
-        p: ["For a full redesign of a large home or a brand-sensitive commercial space, a separate designer can help with concepts and 3D views. In that case, ask the contractor to quote against the designer's drawings with an itemised BOQ."],
+        h: "What our design-and-build scope covers",
+        p: [
+          "Layout and space planning for every room, 3D false ceiling design with lighting positions, material and finish selection (laminates, veneers, tiles, paint shades), furniture and storage layouts, and modular kitchen ergonomics — all confirmed with you before execution begins.",
+        ],
+      },
+      {
+        h: "When this approach works best",
+        p: [
+          "This design + execution model is ideal for 2 and 3 BHK apartment interiors, villa renovations, office fit-outs and commercial spaces where you want a single accountable team from concept to handover. If you already have architectural drawings, we can execute against them too — either way, the result is one contract, one BOQ and one team.",
+        ],
       },
     ],
-    related: ["home-interior-design-hyderabad", "turnkey-construction-hyderabad", "commercial-interior-contractors-hyderabad"],
+    related: ["home-interior-design-hyderabad", "turnkey-construction-hyderabad", "false-ceiling-hyderabad", "commercial-interior-contractors-hyderabad"],
   },
 ];
 

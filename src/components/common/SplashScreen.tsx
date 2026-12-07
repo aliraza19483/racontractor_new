@@ -32,7 +32,7 @@ export default function SplashScreen() {
     }
 
     const startTime = Date.now();
-    const duration = 650; // Fast 0.65s animation to protect LCP
+    const duration = 1200; // 1.2s balanced splash animation
 
     const timer = setInterval(() => {
       const elapsed = Date.now() - startTime;
@@ -70,7 +70,7 @@ export default function SplashScreen() {
           exit={{
             y: "-100%",
             transition: {
-              duration: 0.4,
+              duration: 0.5,
               ease: [0.76, 0, 0.24, 1],
             },
           }}

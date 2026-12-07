@@ -310,9 +310,9 @@ export default function Testimonials() {
                           )}
                         </div>
                         <div className="text-left">
-                          <h4 className="text-sm font-semibold text-white font-[family-name:var(--font-dm-sans)]">
+                          <h3 className="text-sm font-semibold text-white font-[family-name:var(--font-dm-sans)]">
                             {testimonial.clientName}
-                          </h4>
+                          </h3>
                           <p className="text-xs text-white/50 font-[family-name:var(--font-dm-sans)] flex items-center gap-1 mt-0.5">
                             <MapPin className="w-3 h-3 text-[var(--color-gold)]" />
                             {testimonial.projectType} · <strong className="text-white/70">{testimonial.location}</strong>

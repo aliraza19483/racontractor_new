@@ -9,16 +9,14 @@ function subscribe(callback: () => void) {
 }
 
 function getSnapshot() {
-  if (typeof window === "undefined") return false;
-  const isDev = process.env.NODE_ENV === "development";
+  if (typeof window === "undefined") return true;
   const forceSplash = window.location.search.includes("splash");
-  const shown = sessionStorage.getItem("ra_splash_shown_v2");
-  if (forceSplash || isDev) return false;
-  return Boolean(shown);
+  if (forceSplash) return false;
+  return true;
 }
 
 function getServerSnapshot() {
-  return false;
+  return true;
 }
 
 export default function SplashScreen() {

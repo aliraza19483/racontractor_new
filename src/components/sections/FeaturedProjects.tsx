@@ -83,7 +83,7 @@ export default function FeaturedProjects() {
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mt-12">
           <Link href="/projects" className="btn-luxury btn-outline-dark">View All Projects</Link>
-          <Link href="/gallery" className="btn-luxury bg-[var(--color-gold)] text-white hover:bg-[var(--color-gold-dark)] shadow-md flex items-center gap-2">
+          <Link href="/gallery" className="btn-luxury btn-gold shadow-md flex items-center gap-2">
             <span>Site Photos</span>
             <ArrowUpRight className="w-4 h-4" />
           </Link>

@@ -56,7 +56,7 @@ export default function Footer() {
                 CONTRACTOR
               </span>
             </Link>
-            <p className="text-sm text-white/50 leading-relaxed mb-6 font-[family-name:var(--font-dm-sans)]">
+            <p className="text-sm text-white/75 leading-relaxed mb-6 font-[family-name:var(--font-dm-sans)]">
               Civil construction and interior contractors in Hyderabad: turnkey projects, home interiors, false ceilings, painting, electrical work and commercial fit-outs.
             </p>
 
@@ -83,15 +83,15 @@ export default function Footer() {
 
           {/* Quick Links */}
           <div>
-            <h4 className="text-sm font-semibold uppercase tracking-[0.15em] text-white mb-6 font-[family-name:var(--font-dm-sans)]">
+            <h2 className="text-sm font-semibold uppercase tracking-[0.15em] text-white mb-6 font-[family-name:var(--font-dm-sans)]">
               Quick Links
-            </h4>
-            <ul className="space-y-3">
+            </h2>
+            <ul className="space-y-1.5">
               {navItems.map((item) => (
                 <li key={item.label}>
                   <Link
                     href={item.href}
-                    className="text-sm text-white/50 hover:text-[var(--color-gold)] transition-colors inline-flex items-center gap-1 font-[family-name:var(--font-dm-sans)]"
+                    className="text-sm text-white/75 hover:text-[var(--color-gold)] transition-colors inline-flex items-center gap-1 py-1 font-[family-name:var(--font-dm-sans)]"
                   >
                     {item.label}
                   </Link>
@@ -102,15 +102,15 @@ export default function Footer() {
 
           {/* Services */}
           <div>
-            <h4 className="text-sm font-semibold uppercase tracking-[0.15em] text-white mb-6 font-[family-name:var(--font-dm-sans)]">
+            <h2 className="text-sm font-semibold uppercase tracking-[0.15em] text-white mb-6 font-[family-name:var(--font-dm-sans)]">
               Our Services
-            </h4>
-            <ul className="space-y-3">
+            </h2>
+            <ul className="space-y-1.5">
               {footerServices.map((service) => (
                 <li key={service.label}>
                   <Link
                     href={service.href}
-                    className="text-sm text-white/50 hover:text-[var(--color-gold)] transition-colors inline-flex items-center gap-1 font-[family-name:var(--font-dm-sans)]"
+                    className="text-sm text-white/75 hover:text-[var(--color-gold)] transition-colors inline-flex items-center gap-1 py-1 font-[family-name:var(--font-dm-sans)]"
                   >
                     {service.label}
                   </Link>
@@ -121,31 +121,31 @@ export default function Footer() {
 
           {/* Contact Info */}
           <div>
-            <h4 className="text-sm font-semibold uppercase tracking-[0.15em] text-white mb-6 font-[family-name:var(--font-dm-sans)]">
+            <h2 className="text-sm font-semibold uppercase tracking-[0.15em] text-white mb-6 font-[family-name:var(--font-dm-sans)]">
               Get in Touch
-            </h4>
-            <div className="space-y-4">
+            </h2>
+            <div className="space-y-2">
               <a
                 href={`tel:${siteConfig.phone.replace(/\s/g, "")}`}
-                className="flex items-start gap-3 text-sm text-white/50 hover:text-[var(--color-gold)] transition-colors group font-[family-name:var(--font-dm-sans)]"
+                className="flex items-center gap-3 py-2 text-sm text-white/75 hover:text-[var(--color-gold)] transition-colors group font-[family-name:var(--font-dm-sans)]"
               >
-                <Phone className="w-4 h-4 mt-0.5 text-[var(--color-gold)]/60 group-hover:text-[var(--color-gold)]" />
+                <Phone className="w-4 h-4 text-[var(--color-gold)]/80 group-hover:text-[var(--color-gold)] shrink-0" />
                 {siteConfig.phone}
               </a>
               <a
                 href={`mailto:${siteConfig.email}`}
-                className="flex items-start gap-3 text-sm text-white/50 hover:text-[var(--color-gold)] transition-colors group font-[family-name:var(--font-dm-sans)]"
+                className="flex items-center gap-3 py-2 text-sm text-white/75 hover:text-[var(--color-gold)] transition-colors group font-[family-name:var(--font-dm-sans)]"
               >
-                <Mail className="w-4 h-4 mt-0.5 text-[var(--color-gold)]/60 group-hover:text-[var(--color-gold)]" />
+                <Mail className="w-4 h-4 text-[var(--color-gold)]/80 group-hover:text-[var(--color-gold)] shrink-0" />
                 {siteConfig.email}
               </a>
               <a
                 href={siteConfig.googleMapsUrl || "https://maps.app.goo.gl/Fr5AXyx2DzKuqXZN8"}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-start gap-3 text-sm text-white/50 hover:text-[var(--color-gold)] transition-colors group font-[family-name:var(--font-dm-sans)]"
+                className="flex items-start gap-3 py-2 text-sm text-white/75 hover:text-[var(--color-gold)] transition-colors group font-[family-name:var(--font-dm-sans)]"
               >
-                <MapPin className="w-4 h-4 mt-0.5 text-[var(--color-gold)]/60 group-hover:text-[var(--color-gold)] shrink-0" />
+                <MapPin className="w-4 h-4 mt-0.5 text-[var(--color-gold)]/80 group-hover:text-[var(--color-gold)] shrink-0" />
                 <span>{siteConfig.address}</span>
               </a>
             </div>
@@ -159,13 +159,13 @@ export default function Footer() {
           </div>
           {/* Areas */}
           <div className="lg:col-span-4">
-            <h4 className="text-sm font-semibold uppercase tracking-[0.15em] text-white mb-4 font-[family-name:var(--font-dm-sans)]">
+            <h2 className="text-sm font-semibold uppercase tracking-[0.15em] text-white mb-4 font-[family-name:var(--font-dm-sans)]">
               Areas We Serve
-            </h4>
+            </h2>
             <ul className="flex flex-wrap gap-x-5 gap-y-2">
               {areas.map((a) => (
                 <li key={a.slug}>
-                  <Link href={`/areas/${a.slug}`} className="text-sm text-white/50 hover:text-[var(--color-gold)] transition-colors font-[family-name:var(--font-dm-sans)]">
+                  <Link href={`/areas/${a.slug}`} className="text-sm text-white/75 hover:text-[var(--color-gold)] transition-colors inline-block py-1 font-[family-name:var(--font-dm-sans)]">
                     {a.name}
                   </Link>
                 </li>
@@ -178,19 +178,19 @@ export default function Footer() {
       {/* Bottom Bar */}
       <div className="border-t border-white/5">
         <div className="container-luxury py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
-          <p className="text-xs text-white/30 font-[family-name:var(--font-dm-sans)]">
+          <p className="text-xs text-white/75 font-[family-name:var(--font-dm-sans)]">
             © {currentYear} RA CONTRACTOR. All rights reserved.
           </p>
           <div className="flex gap-6">
             <Link
               href="/privacy"
-              className="text-xs text-white/30 hover:text-white/60 transition-colors font-[family-name:var(--font-dm-sans)]"
+              className="text-xs text-white/75 hover:text-white transition-colors py-1.5 inline-block font-[family-name:var(--font-dm-sans)]"
             >
               Privacy Policy
             </Link>
             <Link
               href="/terms"
-              className="text-xs text-white/30 hover:text-white/60 transition-colors font-[family-name:var(--font-dm-sans)]"
+              className="text-xs text-white/75 hover:text-white transition-colors py-1.5 inline-block font-[family-name:var(--font-dm-sans)]"
             >
               Terms of Service
             </Link>

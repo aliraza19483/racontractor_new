@@ -16,7 +16,7 @@ export default function ContactCTA() {
   const y = useTransform(scrollYProgress, [0, 1], [60, -60]);
 
   return (
-    <section ref={ref} id="contact" className="relative py-24 md:py-32 overflow-hidden">
+    <section ref={ref} id="contact" className="relative py-24 md:py-32 overflow-hidden bg-[var(--color-navy)]">
       {/* Background Image with Parallax */}
       <motion.div className="absolute inset-0 z-0" style={{ y }}>
         <div

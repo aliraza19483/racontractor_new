@@ -9,14 +9,16 @@ function subscribe(callback: () => void) {
 }
 
 function getSnapshot() {
-  if (typeof window === "undefined") return true;
+  if (typeof window === "undefined") return false;
+  const isDev = process.env.NODE_ENV === "development";
   const forceSplash = window.location.search.includes("splash");
-  if (forceSplash) return false;
-  return true;
+  const shown = sessionStorage.getItem("ra_splash_shown_v2");
+  if (forceSplash || isDev) return false;
+  return Boolean(shown);
 }
 
 function getServerSnapshot() {
-  return true;
+  return false;
 }
 
 export default function SplashScreen() {
@@ -30,7 +32,7 @@ export default function SplashScreen() {
     }
 
     const startTime = Date.now();
-    const duration = 2000; // 2.0 seconds animation
+    const duration = 650; // Fast 0.65s animation to protect LCP
 
     const timer = setInterval(() => {
       const elapsed = Date.now() - startTime;
@@ -42,11 +44,9 @@ export default function SplashScreen() {
         if (typeof window !== "undefined") {
           sessionStorage.setItem("ra_splash_shown_v2", "true");
         }
-        setTimeout(() => {
-          setIsLoading(false);
-        }, 300);
+        setIsLoading(false);
       }
-    }, 20);
+    }, 16);
 
     return () => clearInterval(timer);
   }, [isAlreadyShown]);
@@ -70,7 +70,7 @@ export default function SplashScreen() {
           exit={{
             y: "-100%",
             transition: {
-              duration: 0.8,
+              duration: 0.4,
               ease: [0.76, 0, 0.24, 1],
             },
           }}
@@ -142,7 +142,7 @@ export default function SplashScreen() {
                 transition={{ ease: "linear", duration: 0.05 }}
               />
             </div>
-            <div className="flex justify-between w-full text-[10px] text-white/30 uppercase tracking-[0.2em] font-[family-name:var(--font-dm-sans)]">
+            <div className="flex justify-between w-full text-[10px] text-white/75 uppercase tracking-[0.2em] font-[family-name:var(--font-dm-sans)]">
               <span>Hyderabad · Telangana</span>
               <span>Turnkey Standards</span>
             </div>

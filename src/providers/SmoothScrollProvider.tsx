@@ -2,11 +2,7 @@
 
 import { ReactNode, useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
-import Lenis from "lenis";
-import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
-
-gsap.registerPlugin(ScrollTrigger);
+import type Lenis from "lenis";
 
 interface SmoothScrollProviderProps {
   children: ReactNode;
@@ -26,32 +22,54 @@ export default function SmoothScrollProvider({
   }, [pathname]);
 
   useEffect(() => {
-    const lenis = new Lenis({
-      duration: 1.2,
-      easing: (t: number) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-      touchMultiplier: 2,
-      infinite: false,
-      autoRaf: true,
+    // Skip heavy smooth-scroll + GSAP ticker on mobile / reduced-motion devices
+    if (
+      window.innerWidth < 768 ||
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    ) {
+      return;
+    }
+
+    let destroyed = false;
+    let cleanup: (() => void) | undefined;
+
+    Promise.all([
+      import("lenis"),
+      import("gsap"),
+      import("gsap/ScrollTrigger"),
+    ]).then(([{ default: LenisCtor }, { default: gsap }, { ScrollTrigger }]) => {
+      if (destroyed) return;
+      gsap.registerPlugin(ScrollTrigger);
+
+      const lenis = new LenisCtor({
+        duration: 1.2,
+        easing: (t: number) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+        touchMultiplier: 2,
+        infinite: false,
+        autoRaf: true,
+      });
+
+      lenisRef.current = lenis;
+      lenis.on("scroll", () => {
+        ScrollTrigger.update();
+      });
+
+      const tickerCallback = () => {
+        ScrollTrigger.update();
+      };
+      gsap.ticker.add(tickerCallback);
+      gsap.ticker.lagSmoothing(0);
+
+      cleanup = () => {
+        gsap.ticker.remove(tickerCallback);
+        lenis.destroy();
+        lenisRef.current = null;
+      };
     });
-
-    lenisRef.current = lenis;
-
-    // Sync Lenis scroll with GSAP ScrollTrigger
-    lenis.on("scroll", () => {
-      ScrollTrigger.update();
-    });
-
-    // Also connect GSAP ticker for smooth ScrollTrigger animations
-    const tickerCallback = () => {
-      ScrollTrigger.update();
-    };
-    gsap.ticker.add(tickerCallback);
-    gsap.ticker.lagSmoothing(0);
 
     return () => {
-      gsap.ticker.remove(tickerCallback);
-      lenis.destroy();
-      lenisRef.current = null;
+      destroyed = true;
+      cleanup?.();
     };
   }, []);
 

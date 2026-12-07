@@ -1,13 +1,15 @@
+import dynamic from "next/dynamic";
 import Hero from "@/components/sections/Hero";
 import AboutStudio from "@/components/sections/AboutStudio";
 import FeaturedProjects from "@/components/sections/FeaturedProjects";
 import WhyChooseUs from "@/components/sections/WhyChooseUs";
 import InteriorCategories from "@/components/sections/InteriorCategories";
-import DesignProcess from "@/components/sections/DesignProcess";
-import Testimonials from "@/components/sections/Testimonials";
-import MaterialPartners from "@/components/sections/MaterialPartners";
-import HomeFAQ from "@/components/sections/HomeFAQ";
-import ContactCTA from "@/components/sections/ContactCTA";
+
+const DesignProcess = dynamic(() => import("@/components/sections/DesignProcess"));
+const Testimonials = dynamic(() => import("@/components/sections/Testimonials"));
+const MaterialPartners = dynamic(() => import("@/components/sections/MaterialPartners"));
+const HomeFAQ = dynamic(() => import("@/components/sections/HomeFAQ"));
+const ContactCTA = dynamic(() => import("@/components/sections/ContactCTA"));
 
 export default function Home() {
   return (

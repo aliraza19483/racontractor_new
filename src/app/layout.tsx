@@ -1,3 +1,4 @@
+import Script from "next/script";
 import { services } from "@/lib/services";
 import { areas } from "@/lib/areas";
 import type { Metadata } from "next";
@@ -144,25 +145,6 @@ export default function RootLayout({
       className={`${playfair.variable} ${dmSans.variable} ${cormorant.variable}`}
     >
       <head>
-        {/* Google tag (gtag.js) */}
-        {/* eslint-disable @next/next/next-script-for-ga */}
-        <script
-          async
-          src="https://www.googletagmanager.com/gtag/js?id=AW-18503078719"
-        />
-        <script
-          id="google-tag-aw"
-          dangerouslySetInnerHTML={{
-            __html: `
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){dataLayer.push(arguments);}
-              window.gtag = gtag;
-              gtag('js', new Date());
-              gtag('config', 'AW-18503078719');
-            `,
-          }}
-        />
-        {/* eslint-enable @next/next/next-script-for-ga */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLdOrganization) }}
@@ -181,6 +163,19 @@ export default function RootLayout({
           <FloatingActions />
           <CookieConsent />
         </SmoothScrollProvider>
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=AW-18503078719"
+          strategy="lazyOnload"
+        />
+        <Script id="google-tag-aw" strategy="lazyOnload">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            window.gtag = gtag;
+            gtag('js', new Date());
+            gtag('config', 'AW-18503078719');
+          `}
+        </Script>
       </body>
     </html>
   );

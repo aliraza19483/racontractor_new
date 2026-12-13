@@ -20,7 +20,10 @@ const nextConfig: NextConfig = {
     return [{ source: "/:path*", headers: securityHeaders }];
   },
   async redirects() {
-    const legacy = [{ source: "/services/luxury-interior-design-hyderabad", destination: "/services/home-interior-design-hyderabad", permanent: true }];
+    const legacy = [
+      { source: "/home", destination: "/", permanent: true },
+      { source: "/services/luxury-interior-design-hyderabad", destination: "/services/home-interior-design-hyderabad", permanent: true },
+    ];
     const projects = ["moldtech-technologies", "moldtech-packaging", "prithuvi-toyota-showroom", "deloitte-delhi"].map((slug) => ({
       source: `/projects/${slug}`,
       destination: "/projects",

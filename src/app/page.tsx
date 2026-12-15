@@ -5,6 +5,7 @@ import FeaturedProjects from "@/components/sections/FeaturedProjects";
 import WhyChooseUs from "@/components/sections/WhyChooseUs";
 import InteriorCategories from "@/components/sections/InteriorCategories";
 
+const SiteShowcase = dynamic(() => import("@/components/sections/SiteShowcase"));
 const DesignProcess = dynamic(() => import("@/components/sections/DesignProcess"));
 const Testimonials = dynamic(() => import("@/components/sections/Testimonials"));
 const MaterialPartners = dynamic(() => import("@/components/sections/MaterialPartners"));
@@ -17,6 +18,7 @@ export default function Home() {
       <Hero />
       <AboutStudio />
       <FeaturedProjects />
+      <SiteShowcase />
       <WhyChooseUs />
       <InteriorCategories />
       <DesignProcess />

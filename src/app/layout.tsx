@@ -11,7 +11,7 @@ import CookieConsent from "@/components/common/CookieConsent";
 import SplashScreen from "@/components/common/SplashScreen";
 import "./globals.css";
 
-const TITLE = "False Ceiling & Turnkey Interior Contractors in Hyderabad | RA Contractor";
+const TITLE = "RA Contractor Hyderabad | False Ceiling & Turnkey Interior Contractors";
 const DESC =
   "Looking for premium false ceiling contractors in Hyderabad? RA Contractor provides expert gypsum boarding, POP design, profile lighting, and turnkey civil interior services across Jubilee Hills, Gachibowli, Banjara Hills, and Madhapur. Call +91 83748 97487 for a free site inspection.";
 

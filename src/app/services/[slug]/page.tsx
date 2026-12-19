@@ -46,6 +46,7 @@ export default async function ServicePage({ params }: Props) {
       name: s.h1,
       description: s.metaDescription,
       url,
+      image: (media.photos.length > 0 ? media.photos.slice(0, 6).map((p) => `${siteConfig.url}${p.src}`) : [`${siteConfig.url}${s.image}`]),
       serviceType: s.name,
       provider: { "@id": `${siteConfig.url}/#organization` },
       areaServed: { "@type": "City", name: "Hyderabad" },

@@ -1,6 +1,7 @@
 import Script from "next/script";
 import { services } from "@/lib/services";
 import { areas } from "@/lib/areas";
+import { districts } from "@/lib/districts";
 import type { Metadata } from "next";
 import { playfair, dmSans, cormorant } from "@/lib/fonts";
 import SmoothScrollProvider from "@/providers/SmoothScrollProvider";
@@ -130,8 +131,10 @@ const jsonLdOrganization = {
   },
   hasMap: "https://maps.app.goo.gl/Fr5AXyx2DzKuqXZN8",
   areaServed: [
+    ...districts.map((d) => ({ "@type": "AdministrativeArea", name: `${d.districtName} District, Telangana` })),
     ...areas.map((a) => ({ "@type": "AdministrativeArea", name: `${a.name}, Hyderabad` })),
     { "@type": "City", name: "Hyderabad" },
+    { "@type": "State", name: "Telangana" },
   ],
   sameAs: [
     "https://maps.app.goo.gl/Fr5AXyx2DzKuqXZN8",

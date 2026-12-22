@@ -8,18 +8,20 @@ import Turnstile from "@/components/contact/Turnstile";
 import { ENQUIRY_CONVERSION_KEY } from "@/lib/analytics";
 
 const serviceOptions = [
+  "Commercial Interior Fit-out",
+  "False Ceiling & Lighting",
+  "Gypsum Partition",
+  "PVC & Fluted Paneling",
+  "Electrical Work",
+  "Painting & Wall Finishes",
   "Civil Construction",
   "Turnkey Construction",
   "Home Interior Design",
   "Modular Kitchen",
-  "False Ceiling & Lighting",
-  "Painting & Wall Finishes",
-  "Electrical Work",
-  "Commercial Interior Fit-out",
   "Carpentry & Wardrobes",
   "Other",
 ];
-const propertyOptions = ["Apartment / Flat", "Independent House / Villa", "Office", "Shop / Showroom", "Open Plot", "Other"];
+const propertyOptions = ["Office", "Shop / Showroom", "Clinic / Healthcare", "Warehouse / Industrial", "Apartment / Flat", "Independent House / Villa", "Other"];
 const budgetOptions = ["Under ₹5 lakh", "₹5–15 lakh", "₹15–30 lakh", "₹30 lakh+", "Need guidance"];
 const timelineOptions = ["Immediately", "Within 1 month", "1–3 months", "Just exploring"];
 const callTimeOptions = ["Morning (9–12)", "Afternoon (12–4)", "Evening (4–8)", "Anytime"];
@@ -31,8 +33,9 @@ const quickAdds = [
   "Renovation of an existing space.",
 ];
 const areaSuggestions = [
-  "Borabanda", "Madhapur", "Gachibowli", "Kondapur", "Kukatpally", "Jubilee Hills", "Banjara Hills",
-  "Miyapur", "Ameerpet", "Secunderabad", "Uppal", "LB Nagar", "Kompally", "Manikonda", "Tellapur",
+  "HITEC City", "Gachibowli", "Madhapur", "Jubilee Hills", "Banjara Hills", "Kondapur",
+  "Kokapet", "Borabanda", "Kukatpally (KPHB)", "Kompally", "Uppal", "Shamshabad",
+  "Patancheru", "Tellapur", "Sangareddy", "Warangal", "Hanumakonda", "Karimnagar", "Khammam",
 ];
 
 const stepTitles = ["Service", "Project", "Details", "Contact"];
@@ -67,6 +70,7 @@ type Values = {
   budget: string;
   timeline: string;
   location: string;
+  company: string;
   message: string;
   name: string;
   phone: string;
@@ -83,6 +87,7 @@ const emptyValues: Values = {
   budget: "",
   timeline: "",
   location: "",
+  company: "",
   message: "",
   name: "",
   phone: "",
@@ -140,6 +145,7 @@ function readDraft(): Values | null {
       budget: str("budget"),
       timeline: str("timeline"),
       location: str("location"),
+      company: str("company"),
       message: str("message").slice(0, MAX_MESSAGE),
       name: str("name"),
       phone: formatPhone(str("phone")),
@@ -286,6 +292,7 @@ export default function EnquiryForm() {
     timeline: values.timeline,
     callTime: values.callTime,
     location: values.location,
+    company: values.company,
     message: values.message,
     website: values.website,
     turnstileToken: captchaToken,
@@ -301,6 +308,7 @@ export default function EnquiryForm() {
     values.location && `Location: ${values.location}`,
     values.message && `Requirement: ${values.message}`,
     values.name && `Name: ${values.name}`,
+    values.company && `Company: ${values.company}`,
     values.phone && `Mobile: +91 ${values.phone}`,
     values.callTime && `Best time to call: ${values.callTime}`,
   ]
@@ -684,7 +692,19 @@ export default function EnquiryForm() {
               </div>
               {err("phone")}
             </div>
-            <div className="sm:col-span-2">
+            <div>
+              <label htmlFor="enq-company" className={labelClass}>Company / Business Name (optional)</label>
+              <input
+                id="enq-company"
+                name="company"
+                autoComplete="organization"
+                placeholder="For commercial / office enquiries"
+                value={values.company}
+                onChange={(e) => update("company", e.target.value)}
+                className={`${fieldClass} border-[var(--color-gray-light)]`}
+              />
+            </div>
+            <div>
               <label htmlFor="enq-email" className={labelClass}>Email (optional)</label>
               <input
                 id="enq-email"

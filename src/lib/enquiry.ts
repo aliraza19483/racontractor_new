@@ -23,6 +23,7 @@ export const enquirySchema = z.object({
   timeline: z.string().trim().max(40).optional().default(""),
   callTime: z.string().trim().max(40).optional().default(""),
   location: z.string().trim().max(120).optional().default(""),
+  company: z.string().trim().max(100).optional().default(""),
   message: z.string().trim().min(10, "Please describe your requirement in a few words").max(1500),
   /** honeypot, must stay empty */
   website: z.string().optional().default(""),
@@ -35,6 +36,7 @@ export type Enquiry = z.infer<typeof enquirySchema>;
 export function buildEmail(e: Enquiry) {
   const lines = [
     `Name: ${e.name}`,
+    ...(e.company ? [`Company: ${e.company}`] : []),
     `Phone: ${e.phone}`,
     `Email: ${e.email || "-"}`,
     `Best time to call: ${e.callTime || "-"}`,

@@ -3,6 +3,7 @@ import { services } from "@/lib/services";
 import { serviceMedia } from "@/lib/serviceContent";
 import { projectPages } from "@/lib/projects";
 import { areas } from "@/lib/areas";
+import { districts } from "@/lib/districts";
 import { posts } from "@/lib/blog";
 import { galleryItems, publicGalleryItems } from "@/lib/galleryData";
 import { siteShowcases } from "@/lib/siteShowcase";
@@ -62,6 +63,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE}/gallery`, lastModified: now, changeFrequency: "monthly" as const, priority: 0.6, images: galleryImages },
     { url: `${BASE}/blog`, lastModified: now, changeFrequency: "weekly" as const, priority: 0.6 },
     { url: `${BASE}/areas`, lastModified: now, changeFrequency: "monthly" as const, priority: 0.7 },
+    { url: `${BASE}/areas-we-serve`, lastModified: now, changeFrequency: "monthly" as const, priority: 0.8 },
+    ...districts.map((d) => {
+      const imgs = d.photoIds
+        .map((id) => galleryItems.find((g) => g.id === id)?.src)
+        .filter((src): src is string => Boolean(src))
+        .map(abs);
+      return {
+        url: `${BASE}/${d.slug}`,
+        lastModified: now,
+        changeFrequency: "monthly" as const,
+        priority: 0.8,
+        ...(imgs.length > 0 ? { images: imgs } : {}),
+      };
+    }),
     ...areas.map((a) => {
       const imgs = (a.photoIds ?? [])
         .map((id) => galleryItems.find((g) => g.id === id)?.src)

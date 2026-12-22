@@ -21,6 +21,11 @@ export default function AreasPage() {
           <p className="mt-6 max-w-3xl text-white/70 text-lg">
             Civil, interior and fit-out work across Hyderabad from our Borabanda office. Choose your locality, or call {siteConfig.phone} to confirm availability.
           </p>
+          <div className="mt-6">
+            <Link href="/areas-we-serve" className="btn-luxury btn-gold">
+              Explore All 8 Telangana Districts →
+            </Link>
+          </div>
         </div>
       </section>
       <section className="section section-light">

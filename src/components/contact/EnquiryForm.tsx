@@ -181,11 +181,10 @@ function ChipGroup({
               type="button"
               aria-pressed={on}
               onClick={() => onChange(on ? "" : o)}
-              className={`rounded-full border !px-4 !py-1.5 text-sm font-[family-name:var(--font-dm-sans)] transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-gold)]/60 ${
-                on
-                  ? "border-[var(--color-gold)] bg-[var(--color-gold)] text-[var(--color-navy)] font-medium"
-                  : "border-[var(--color-gray-light)] bg-white text-[var(--color-black-soft)] hover:border-[var(--color-gold)]"
-              }`}
+              className={`rounded-full border !px-4 !py-1.5 text-sm font-[family-name:var(--font-dm-sans)] transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-gold)]/60 ${on
+                ? "border-[var(--color-gold)] bg-[var(--color-gold)] text-[var(--color-navy)] font-medium"
+                : "border-[var(--color-gray-light)] bg-white text-[var(--color-black-soft)] hover:border-[var(--color-gold)]"
+                }`}
             >
               {o}
             </button>
@@ -486,11 +485,10 @@ export default function EnquiryForm() {
               disabled={n > maxStep}
               aria-current={active ? "step" : undefined}
               onClick={() => goTo(n)}
-              className={`rounded-full border !px-3 !py-1 text-xs transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-gold)]/60 disabled:cursor-not-allowed disabled:opacity-50 ${
-                active
-                  ? "border-[var(--color-gold)] bg-[var(--color-gold)]/10 font-semibold text-[var(--color-navy)]"
-                  : "border-[var(--color-gray-light)] text-[var(--color-gray-medium)]"
-              }`}
+              className={`rounded-full border !px-3 !py-1 text-xs transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--color-gold)]/60 disabled:cursor-not-allowed disabled:opacity-50 ${active
+                ? "border-[var(--color-gold)] bg-[var(--color-gold)]/10 font-semibold text-[var(--color-navy)]"
+                : "border-[var(--color-gray-light)] text-[var(--color-gray-medium)]"
+                }`}
             >
               {done ? "✓ " : `${n}. `}
               {t}
@@ -531,11 +529,10 @@ export default function EnquiryForm() {
                   <input id={id} type="checkbox" className="peer sr-only" checked={on} onChange={() => toggleService(s)} />
                   <label
                     htmlFor={id}
-                    className={`flex min-h-[3.5rem] cursor-pointer items-center justify-between gap-2 rounded-md border !px-3 !py-3 text-sm transition-colors peer-focus-visible:ring-2 peer-focus-visible:ring-[var(--color-gold)]/60 ${
-                      on
-                        ? "border-[var(--color-gold)] bg-[var(--color-gold)]/10 font-medium text-[var(--color-navy)]"
-                        : `${errors.services ? "border-red-500" : "border-[var(--color-gray-light)]"} bg-white text-[var(--color-black-soft)] hover:border-[var(--color-gold)]`
-                    }`}
+                    className={`flex min-h-[3.5rem] cursor-pointer items-center justify-between gap-2 rounded-md border !px-3 !py-3 text-sm transition-colors peer-focus-visible:ring-2 peer-focus-visible:ring-[var(--color-gold)]/60 ${on
+                      ? "border-[var(--color-gold)] bg-[var(--color-gold)]/10 font-medium text-[var(--color-navy)]"
+                      : `${errors.services ? "border-red-500" : "border-[var(--color-gray-light)]"} bg-white text-[var(--color-black-soft)] hover:border-[var(--color-gold)]`
+                      }`}
                   >
                     <span>{s}</span>
                     {on && <CheckCircle2 className="h-4 w-4 shrink-0 text-[var(--color-gold-dark)]" aria-hidden="true" />}

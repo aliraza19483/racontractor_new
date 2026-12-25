@@ -1,45 +1,8 @@
 {
-  "$schema": "https://ard.dev/schema/v1/ard.json",
-  "version": "1.0",
-  "provider": {
-    "name": "RA Contractor",
-    "url": "https://racontractor.in",
-    "description": "Commercial interior execution partner and turnkey civil & interior contractor in Hyderabad and Telangana, India.",
-    "contact": {
-      "phone": "+91 83748 97487",
-      "email": "racontractor35@gmail.com"
-    }
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "RA Contractor",
+    "identifier": "did:web:racontractor.in"
   },
-  "resources": [
-    {
-      "name": "Services Catalog",
-      "type": "webpage",
-      "url": "https://racontractor.in/services",
-      "description": "Commercial interior fit-outs, false ceilings, gypsum partitions, electrical, painting, civil work and modular kitchens."
-    },
-    {
-      "name": "Areas We Serve",
-      "type": "webpage",
-      "url": "https://racontractor.in/areas-we-serve",
-      "description": "District-wise service directory covering Hyderabad, Rangareddy, Medchal-Malkajgiri, Sangareddy, Warangal, Hanumakonda, Karimnagar and Khammam."
-    },
-    {
-      "name": "Project Enquiry & Quote",
-      "type": "webpage",
-      "url": "https://racontractor.in/contact",
-      "description": "Request an itemised BOQ or schedule a site inspection."
-    },
-    {
-      "name": "LLMs Summary",
-      "type": "documentation",
-      "url": "https://racontractor.in/llms.txt",
-      "description": "Markdown overview of RA Contractor services, service areas and contact information."
-    },
-    {
-      "name": "XML Sitemap",
-      "type": "sitemap",
-      "url": "https://racontractor.in/sitemap.xml",
-      "description": "Complete sitemap of pages and site photographs."
-    }
-  ]
+  "entries": []
 }

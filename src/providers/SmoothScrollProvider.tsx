@@ -2,6 +2,7 @@
 
 import { ReactNode, useEffect, useRef } from "react";
 import { usePathname } from "next/navigation";
+import { MotionConfig } from "framer-motion";
 import type Lenis from "lenis";
 
 interface SmoothScrollProviderProps {
@@ -73,6 +74,6 @@ export default function SmoothScrollProvider({
     };
   }, []);
 
-  return <>{children}</>;
+  return <MotionConfig reducedMotion="user">{children}</MotionConfig>;
 }
 

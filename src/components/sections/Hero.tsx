@@ -19,7 +19,7 @@ export default function Hero() {
   const scale = useTransform(scrollYProgress, [0, 0.5], [1, 1.1]);
 
   // Word-by-word animation for headline
-  const headlineWords = "Civil Construction & Interior Contractors in Hyderabad".split(" ");
+  const headlineWords = "Commercial Interiors & Fit-Out Contractors in Hyderabad".split(" ");
 
   const containerVariants = {
     hidden: {},

@@ -7,7 +7,7 @@ import { siteConfig } from "@/lib/constants";
 export const metadata: Metadata = {
   title: "Contact Us: Interior Contractors Hyderabad",
   description:
-    "Call, WhatsApp or send an enquiry to RA Contractor in Borabanda, Hyderabad for civil construction, interiors, false ceilings, painting and electrical work.",
+    "Call, WhatsApp or send an enquiry to RA Contractor in Borabanda, Hyderabad for commercial interiors, false ceilings, gypsum partitions, painting and electrical work.",
   alternates: { canonical: "/contact" },
 };
 

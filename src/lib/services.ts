@@ -34,9 +34,9 @@ export const services: ServicePage[] = [
     metaDescription:
       "End-to-end turnkey construction in Hyderabad: civil work, MEP and interior fit-out under one contract with an itemised BOQ and site supervision.",
     intro:
-      "Turnkey means one contractor is responsible for the whole project: civil construction, MEP, interior fit-out and handover. RA Contractor coordinates every trade under a single contract, with an itemised BOQ and a dedicated site manager, so you deal with one team instead of many vendors.",
+      "Turnkey means one contractor is responsible for the whole project: commercial interior execution, MEP, interior fit-out and handover. RA Contractor coordinates every trade under a single contract, with an itemised BOQ and a dedicated site manager, so you deal with one team instead of many vendors.",
     features: [
-      "Civil construction and structural work",
+      "Commercial interior execution and structural finishing",
       "Plumbing and electrical (MEP) coordination",
       "Interior fit-out and finishing",
       "Itemised BOQ before work starts",
@@ -62,11 +62,11 @@ export const services: ServicePage[] = [
   },
   {
     slug: "civil-contractors-hyderabad",
-    name: "Civil Construction",
-    h1: "Civil Contractors in Hyderabad",
-    metaTitle: "Civil Contractors in Hyderabad",
+    name: "Commercial Interior & Civil Finishing",
+    h1: "Commercial Interior & Civil Contractors in Hyderabad",
+    metaTitle: "Commercial Interior & Civil Contractors in Hyderabad",
     metaDescription:
-      "Civil construction contractors in Hyderabad for homes and commercial spaces: RCC, masonry, plastering, waterproofing, flooring and renovation.",
+      "Commercial interior execution and civil finishing contractors in Hyderabad for offices, commercial spaces and homes: masonry, plastering, waterproofing, flooring and renovation.",
     intro:
       "End-to-end civil work for homes and commercial spaces, from structure to finishing, managed under one contract with a clear BOQ and site supervision.",
     features: [

@@ -93,7 +93,7 @@ const CATEGORY_DETAILS: Record<string, { description: string; features: string[]
     features: ["Open-plan Engineering Workstations", "Glass Executive Cabins & Boardrooms", "Designer Linear LED Ceilings", "Acoustic Timber Slat Panelling", "Server Room & Network Cabling", "Cafeteria & Reception Hub"],
   },
   "moldtech-packaging": {
-    description: "End-to-end turnkey civil construction and administrative office execution for Moldtech Packaging Pvt Ltd, incorporating premium marble reception, packaging display galleries, executive boardrooms, and industrial civil finishing.",
+    description: "End-to-end turnkey commercial interior and administrative office execution for Moldtech Packaging Pvt Ltd, incorporating premium marble reception, packaging display galleries, executive boardrooms, and industrial finishing.",
     features: ["Industrial Administrative Civil Execution", "Italian Marble Reception Desk", "Display Gallery & Showcases", "Executive Boardroom & Leadership Cabins", "Heavy-duty Vitrified Flooring", "Integrated HVAC & Fire Safety"],
   },
   "prithuvi-toyota-showroom": {
@@ -105,7 +105,7 @@ const CATEGORY_DETAILS: Record<string, { description: string; features: string[]
     features: ["Agile Workspace Pods & Desks", "Smart AV Conference Boardrooms", "Suspended Timber Baffle Ceilings", "Custom Walnut Wall Panelling", "Comprehensive MEP & BMS Control", "Executive Wellness & Dining Suites"],
   },
   "emerald-residence": {
-    description: "A comprehensive turnkey execution of The Emerald Residence in Jubilee Hills — covering civil construction, interior design, modular kitchens, custom wardrobes, and premium finishing across 2,800 sq ft.",
+    description: "A comprehensive turnkey execution of The Emerald Residence in Jubilee Hills — covering turnkey interior execution, interior design, modular kitchens, custom wardrobes, and premium finishing across 2,800 sq ft.",
     features: ["Full Turnkey Civil & Interior", "Modular Kitchen & Wardrobes", "False Ceiling & Lighting Design", "Premium Flooring & Wall Finishes", "Bathroom Fit-outs", "Landscape & Balcony Design"],
   },
   "skyline-corporate": {
@@ -113,8 +113,8 @@ const CATEGORY_DETAILS: Record<string, { description: string; features: string[]
     features: ["Open-plan Workstation Design", "Executive Cabin Interiors", "Conference & Meeting Rooms", "Reception & Lobby Design", "Server Room & Electrical", "Pantry & Breakout Zones"],
   },
   "serene-villa": {
-    description: "Premium civil construction and structural execution of Serene Villa in Kondapur — a 3,500 sq ft luxury residence built from foundation to finishing with top-grade materials.",
-    features: ["Structural & Civil Construction", "RCC Framework & Foundation", "Plumbing & Electrical Rough-in", "Exterior Elevation Design", "Terrace & Garden Landscaping", "Boundary Wall & Gate Design"],
+    description: "Premium turnkey interior and structural execution of Serene Villa in Kondapur — a 3,500 sq ft luxury residence built from foundation to finishing with top-grade materials.",
+    features: ["Structural & Turnkey Execution", "RCC Framework & Foundation", "Plumbing & Electrical Rough-in", "Exterior Elevation Design", "Terrace & Garden Landscaping", "Boundary Wall & Gate Design"],
   },
   "artisan-cafe": {
     description: "A bespoke café interior fit-out at Banjara Hills — crafted with an artisan theme, custom counter design, mood lighting, and Instagram-worthy décor across 1,800 sq ft.",

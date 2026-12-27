@@ -91,7 +91,7 @@ const jsonLdOrganization = {
   telephone: "+91 83748 97487",
   email: "racontractor35@gmail.com",
   description:
-    "Premium false ceiling and turnkey interior contractors in Hyderabad. Expert gypsum boarding, POP design, profile lighting, and civil construction across Jubilee Hills, Gachibowli, Banjara Hills, Madhapur, and all major Hyderabad localities.",
+    "Premium commercial interior execution, false ceiling and turnkey interior contractors in Hyderabad. Expert office fit-outs, gypsum boarding, POP design, and profile lighting across Jubilee Hills, Gachibowli, Banjara Hills, Madhapur, and all major Hyderabad localities.",
   serviceType: "Contractor",
   knowsAbout: [
     "False Ceiling Design",
@@ -103,7 +103,7 @@ const jsonLdOrganization = {
     "Profile Lighting Installation",
     "Cove Lighting Design",
     "Moisture Resistant PVC Ceiling",
-    "Civil Construction Hyderabad",
+    "Commercial Interior Execution Hyderabad",
     "Luxury Villa Renovation",
     "Commercial Fit-out Contractor",
     "Wooden Slat Ceiling Design",

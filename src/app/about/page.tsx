@@ -80,7 +80,7 @@ const reasons = [
   },
   {
     title: "Coordinated Construction and Interior Work",
-    text: "Civil construction and interior finishing can be managed under one coordinated contract, depending on the agreed project scope.",
+    text: "Commercial interior execution and turnkey finishing can be managed under one coordinated contract, depending on the agreed project scope.",
   },
   {
     title: "Site Supervision and Quality Checks",
@@ -105,7 +105,7 @@ const steps = [
   { title: "Site Inspection", text: "We assess the property, take measurements, and identify relevant site conditions." },
   { title: "Scope and BOQ Preparation", text: "We prepare an itemised Bill of Quantities based on the agreed requirements and specified materials." },
   { title: "Planning and Material Selection", text: "Layouts, finishes, fittings, and other specifications are reviewed and finalised before execution." },
-  { title: "Project Execution", text: "Our team coordinates the agreed civil construction, interior installations, and finishing work." },
+  { title: "Project Execution", text: "Our team coordinates the agreed commercial interior installations, civil finishing, and handover work." },
   { title: "Quality Checks and Handover", text: "We review completed work and arrange project handover according to the agreed scope and documentation." },
 ];
 
@@ -163,7 +163,7 @@ export default function AboutPage() {
             <span className="text-white font-medium">About</span>
           </nav>
           <h1 className="!text-white text-3xl md:text-5xl font-[family-name:var(--font-playfair)] font-bold leading-tight">
-            Trusted Civil Construction &amp; Interior Contractors in Hyderabad
+            Trusted Commercial Interior &amp; Turnkey Contractors in Hyderabad
           </h1>
         </div>
       </section>
@@ -175,7 +175,7 @@ export default function AboutPage() {
             <h2 className={h2}>Introduction – About RA Contractor</h2>
             {about.story && <p>{about.story}</p>}
             <p>
-              RA Contractor is a civil construction and interior contracting company in Hyderabad, Telangana, providing construction, renovation, and interior fit-out solutions for residential and commercial properties.
+              RA Contractor is a commercial interior execution and turnkey contracting company in Hyderabad, Telangana, providing office fit-outs, renovation, and interior solutions for commercial and residential properties.
             </p>
             <p>
               We specialize in turnkey construction projects, home interior work, office interiors, modular kitchens, false ceilings, painting, electrical installations, carpentry, and commercial fit-outs. Our goal is to deliver functional, well-finished spaces through careful planning, skilled workmanship, and professional project management.
@@ -253,7 +253,7 @@ export default function AboutPage() {
               </div>
             )}
             <p>
-              For enquiries about civil construction, home interiors, commercial fit-outs, or renovation projects in Hyderabad, contact our team to discuss your requirements.
+              For enquiries about commercial interiors, office fit-outs, home interiors, or renovation projects in Hyderabad, contact our team to discuss your requirements.
             </p>
           </div>
         </div>

@@ -26,7 +26,7 @@ const SocialIcons = {
 };
 
 const footerServices = [
-  { label: "Civil & Construction", href: "/services/civil-contractors-hyderabad" },
+  { label: "Commercial Interiors", href: "/services/commercial-interior-contractors-hyderabad" },
   { label: "Turnkey Construction", href: "/services/turnkey-construction-hyderabad" },
   { label: "False Ceiling & Lighting", href: "/services/false-ceiling-hyderabad" },
   { label: "Painting & Wall Finishes", href: "/services/painting-contractors-hyderabad" },
@@ -57,7 +57,7 @@ export default function Footer() {
               </span>
             </Link>
             <p className="text-sm text-white/75 leading-relaxed mb-6 font-[family-name:var(--font-dm-sans)]">
-              Civil construction and interior contractors in Hyderabad: turnkey projects, home interiors, false ceilings, painting, electrical work and commercial fit-outs.
+              Commercial interior execution and turnkey contractors in Hyderabad: office fit-outs, false ceilings, gypsum partitions, painting, electrical work and home interiors.
             </p>
 
             {/* Social Links */}

@@ -56,7 +56,7 @@ export default function SplashScreen() {
   }
 
   const getTagline = () => {
-    if (progress < 35) return "Civil Construction & Structural Integrity";
+    if (progress < 35) return "Commercial Interior Fit-Out & Execution";
     if (progress < 75) return "Bespoke Architectural Engineering";
     return "Turnkey Luxury Interior Execution";
   };

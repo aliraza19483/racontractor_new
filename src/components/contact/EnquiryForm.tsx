@@ -14,7 +14,6 @@ const serviceOptions = [
   "PVC & Fluted Paneling",
   "Electrical Work",
   "Painting & Wall Finishes",
-  "Civil Construction",
   "Turnkey Construction",
   "Home Interior Design",
   "Modular Kitchen",

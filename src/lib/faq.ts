@@ -13,7 +13,7 @@ export const homeFaqs = [
   },
   {
     q: "Do you handle both civil work and interiors?",
-    a: "Yes. Civil construction, electrical and plumbing coordination, false ceilings, painting, carpentry and finishing are handled under one contract.",
+    a: "Yes. Commercial interior execution, electrical and plumbing coordination, false ceilings, gypsum partitions, painting, carpentry and finishing are handled under one contract.",
   },
   {
     q: "Who manages the project on site?",

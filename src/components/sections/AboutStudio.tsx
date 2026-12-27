@@ -31,7 +31,7 @@ export default function AboutStudio() {
             </SectionReveal>
             <SectionReveal delay={0.2}>
               <p className="text-[var(--color-gray-medium)] leading-relaxed mb-6">
-                RA Contractor is a Hyderabad-based contractor handling civil construction, turnkey projects, home interiors, false ceilings, painting, electrical work and commercial fit-outs.
+                RA Contractor is a Hyderabad-based contractor handling commercial interiors, office fit-outs, false ceilings, gypsum partitions, painting, electrical work and turnkey projects.
               </p>
               <p className="text-[var(--color-gray-medium)] leading-relaxed mb-8">
                 Every project starts with a site inspection and an itemised BOQ, and a site manager oversees the work through to handover.

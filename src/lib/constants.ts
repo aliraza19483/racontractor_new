@@ -6,7 +6,7 @@ import type { SiteConfig, NavItem } from "@/types";
 export const siteConfig: SiteConfig = {
   name: "RA CONTRACTOR",
   description:
-    "Hyderabad-based civil construction and interior contractor: turnkey construction, home interiors, false ceilings, painting, electrical work and commercial fit-outs.",
+    "Hyderabad-based commercial interior execution and turnkey contractor: office fit-outs, false ceilings, gypsum partitions, painting, electrical work and home interiors.",
   url: "https://racontractor.in",
   ogImage: "/images/og-image.jpg",
   phone: "+91 83748 97487",
@@ -30,7 +30,7 @@ export const navItems: NavItem[] = [
     label: "Services",
     href: "/services",
     children: [
-      { label: "Civil Construction", href: "/services/civil-contractors-hyderabad" },
+      { label: "Commercial Interiors", href: "/services/commercial-interior-contractors-hyderabad" },
       { label: "Turnkey Construction", href: "/services/turnkey-construction-hyderabad" },
       { label: "Home Interior Design", href: "/services/home-interior-design-hyderabad" },
       { label: "Modular Kitchens", href: "/services/modular-kitchen-hyderabad" },
@@ -72,7 +72,7 @@ export const designProcess = [
     step: 1,
     title: "Consultation",
     description:
-      "We begin with a comprehensive discussion to align on civil construction requirements, structural goals, and your aesthetic vision.",
+      "We begin with a comprehensive discussion to align on commercial interior requirements, layout goals, and your aesthetic vision.",
     icon: "MessageSquare",
   },
   {
@@ -147,7 +147,7 @@ export const whyChooseUs = [
   {
     title: "Turnkey Contractor Expertise",
     description:
-      "Civil construction, plumbing and electrical coordination and interior fit-out under one contract.",
+      "Commercial interior execution, plumbing and electrical coordination and turnkey fit-out under one contract.",
     icon: "PenTool",
   },
   {
